@@ -1,7 +1,7 @@
 baseurl: "https://rennerocha.com/"
 locale: "en-US"
 title: "Renne Rocha"
-theme: "hugo-tania"
+theme: "renne"
 pagination:
   pagerSize: 6
 

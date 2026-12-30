@@ -46,6 +46,10 @@ section.social a {
   text-wrap: nowrap;
 }
 
+section.social a[href^="mailto:"] {
+  color: #455230;
+}
+
 section.social a:visited {
   color: #455230;
 }

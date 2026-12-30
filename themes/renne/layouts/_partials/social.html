@@ -1,18 +1,8 @@
 <section class="social">
-  <a href="">
-    <i class="fa-solid fa-at"></i>
-    <span>E-mail</span>
+  {{ range site.Params.socialoptions }}
+  <a href="{{ .url }}">
+    <i class="{{ .class }}"></i>
+    <span>{{ .name }}</span>
   </a>
-  <a href="">
-    <i class="fa-brands fa-github"></i>
-    <span>Github</span>
-  </a>
-  <a href="">
-    <i class="fa-brands fa-mastodon"></i>
-    <span>Mastodon</span>
-  </a>
-  <a href="">
-    <i class="fa-solid fa-square-rss"></i>
-    <span>RSS</span>
-  </a>
+  {{ end }}
 </section>

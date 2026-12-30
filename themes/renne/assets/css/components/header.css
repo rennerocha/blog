@@ -1,4 +1,55 @@
-header {
-  border-bottom: 1px solid #222;
-  margin-bottom: 1rem;
+nav {
+  display: flex;
+  border-bottom: 1px solid #637545;
+}
+
+nav h2 {
+  width: 100%;
+  text-wrap: nowrap;
+  font-size: 200%;
+}
+
+nav > div {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: end;
+}
+
+nav > div a {
+  color: #455230;
+  padding: 10px;
+  margin: 5px;
+  text-decoration: none;
+  text-wrap: nowrap;
+}
+
+nav > div a:hover {
+  font-weight: bold;
+  border-bottom: #9BA685 0.125em solid;
+  line-height: 1em;
+}
+
+nav > div a.active {
+  font-weight: bold;
+}
+
+section.social {
+  display: flex;
+  justify-content: center;
+  border-bottom: 1px solid #637545;
+}
+
+section.social a {
+  margin: 15px;
+  text-decoration: none;
+  text-wrap: nowrap;
+}
+
+section.social a:visited {
+  color: #455230;
+}
+
+section.social a:hover {
+  font-weight: bold;
 }
